@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shah Abrar Ul Haq Peerzada — Product & Operations</title>
-<meta name="description" content="Product & Operations profile of Shah Abrar Ul Haq Peerzada, IIT Bombay. PM intern at RevisionDojo (YC F24), founder of Penholt, consultant at PACE IIT & Medical.">
+<title>Shah Abrar Ul Haq Peerzada — Product Engineer</title>
+<meta name="description" content="Shah Abrar Ul Haq Peerzada, IIT Bombay. Founding Product Engineer at PACE x Pley (built pley.fun solo), founder of Penholt, ex-PM intern at RevisionDojo (YC F24). Product, full-stack and applied ML.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -96,7 +96,7 @@
   .card li::before{content:"–";position:absolute;left:0;color:var(--accent)}
 
   /* ---------- Leadership ---------- */
-  .lead-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .lead-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
   @media(max-width:720px){.lead-grid{grid-template-columns:1fr}}
 
   /* ---------- Skills ---------- */
@@ -142,11 +142,11 @@
 
 <header>
   <div class="container">
-    <p class="kicker">Product · Operations · IIT Bombay</p>
+    <p class="kicker">Product · Full-Stack · AI · IIT Bombay</p>
     <h1>Shah Abrar Ul Haq Peerzada</h1>
-    <p class="tagline">I build, ship, and operate products end-to-end — from <strong>user research</strong> through <strong>go-to-market</strong>. Currently consulting on EdTech curriculum at <strong>PACE IIT &amp; Medical</strong>; previously PM intern at <strong>RevisionDojo (YC F24)</strong> and founder of <strong>Penholt</strong>.</p>
+    <p class="tagline">I build and ship products end to end, from <strong>user research</strong> to <strong>edge infrastructure</strong> to <strong>LLM pipelines</strong>. Founding Product Engineer at <strong>PACE x Pley</strong>, where I built <strong>pley.fun</strong> solo. Previously PM intern at <strong>RevisionDojo (YC F24)</strong> and founder of <strong>Penholt</strong>.</p>
     <div class="btns">
-      <a class="btn btn-primary" href="https://penholt.com" target="_blank" rel="noopener">View Penholt ↗</a>
+      <a class="btn btn-primary" href="https://pley.fun" target="_blank" rel="noopener">Visit Pley ↗</a>
       <a class="btn btn-ghost" href="mailto:abrar.iitb@gmail.com">Get in touch</a>
       <a class="btn btn-ghost" href="https://github.com/shahabrar016" target="_blank" rel="noopener">GitHub ↗</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/shah-abrar/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -157,10 +157,10 @@
 
 <div class="container">
   <div class="stats reveal">
+    <div class="stat"><b>0→1</b><span>Pley Built Solo</span></div>
     <div class="stat"><b>300K+</b><span>Students Reached</span></div>
-    <div class="stat"><b>20+</b><span>Features Shaped</span></div>
     <div class="stat"><b>15%</b><span>Engagement Lift</span></div>
-    <div class="stat"><b>₹5L+</b><span>Sponsorships Secured</span></div>
+    <div class="stat"><b>6</b><span>ML Systems Projects</span></div>
   </div>
 </div>
 
@@ -168,18 +168,21 @@
 <section id="featured">
   <div class="container">
     <h2>Featured Project</h2>
-    <p class="section-sub">The product I scoped, designed, built, and shipped — solo.</p>
+    <p class="section-sub">The product I scoped, designed, engineered and shipped, solo.</p>
     <div class="featured reveal">
-      <span class="badge">Featured · Founder &amp; Solo Developer</span>
-      <h3>Penholt — SaaS Academic Workspace for IB Students</h3>
-      <p class="meta">2025 – Present · <a href="https://penholt.com" target="_blank" rel="noopener">penholt.com</a></p>
-      <p>I identified an unmet need in the IB student workflow and independently took Penholt from zero to launch — owning the full product lifecycle: user research, scoping, design, build, and go-to-market.</p>
+      <span class="badge">Featured · Founding Product Engineer</span>
+      <h3>Pley: Real-Time Gamified Learning Platform</h3>
+      <p class="meta">PACE x Pley · May 2026 – Present · <a href="https://pley.fun" target="_blank" rel="noopener">pley.fun</a></p>
+      <p>I built Pley from zero, on my own: product, architecture, infrastructure and go-to-market. Learners play live multiplayer quizzes, teachers host rooms and run Leagues, and every question passes an AI correctness check before it is served.</p>
       <div class="modules">
-        <div class="module"><b>End-to-end ownership</b>Research → design → ship → iterate, with no team handoffs.</div>
-        <div class="module"><b>Feedback-loop iteration</b>Product decisions driven by user feedback and real usage signals.</div>
-        <div class="module"><b>Organic acquisition</b>SEO &amp; discoverability strategy built from day one, driving growth.</div>
+        <div class="module"><b>Edge-native backend</b>Serverless on Cloudflare Workers with WebSocket fan-out for live multiplayer rooms.</div>
+        <div class="module"><b>Secure data layer</b>Supabase Postgres with Row-Level Security and JWT auth, plus Cloudflare D1 edge SQLite for hot reads.</div>
+        <div class="module"><b>Retrieval-first questions</b>Taxonomy-indexed bank (class, subject, topic, difficulty) with single-shot LLM + JSON-schema fallback.</div>
+        <div class="module"><b>LLM-as-judge verifier</b>Re-solves every item and validates options, explanations and KaTeX before serving.</div>
+        <div class="module"><b>Game modes &amp; Leagues</b>Solo, Quick, Friends and Host modes; host-run full-length timed mocks.</div>
+        <div class="module"><b>Learning analytics</b>Topic-wise post-game breakdowns showing learners exactly where they slipped.</div>
       </div>
-      <a class="link" href="https://penholt.com" target="_blank" rel="noopener">Visit penholt.com ↗</a>
+      <a class="link" href="https://pley.fun" target="_blank" rel="noopener">Visit pley.fun ↗</a>
     </div>
   </div>
 </section>
@@ -188,47 +191,49 @@
 <section id="experience">
   <div class="container">
     <h2>Experience</h2>
-    <p class="section-sub">Product, operations, and consulting roles across EdTech, agri-tech, and e-commerce.</p>
+    <p class="section-sub">Product and engineering roles across EdTech and AgriTech.</p>
     <div class="xp">
 
       <div class="xp-item reveal">
-        <div class="xp-head"><h3>EdTech Curriculum Consultant</h3><span class="when">May 2026 – Present</span></div>
-        <p class="xp-co">PACE IIT and Medical <span>· Mumbai, India</span></p>
+        <div class="xp-head"><h3>Founding Product Engineer · Product, Full-Stack, AI</h3><span class="when">May 2026 – Present</span></div>
+        <p class="xp-co">PACE x Pley <span>· Mumbai, India</span></p>
         <ul>
-          <li>Diagnosed content-delivery bottlenecks and redesigned module sequencing via performance-pattern analysis, improving content throughput and student outcome metrics.</li>
-          <li>Built structured documentation, version-control, and tracking systems for curriculum modules, standardizing quality benchmarks across iterative content cycles.</li>
-          <li>Partner with faculty and content teams to translate student performance data into curriculum and sequencing decisions across the test-prep portfolio.</li>
+          <li>Built <a href="https://pley.fun" target="_blank" rel="noopener">pley.fun</a> solo, 0→1: a real-time gamified learning platform, owning product, architecture, infra and GTM.</li>
+          <li>Architected an edge-native serverless backend on Cloudflare Workers with WebSocket fan-out for live multiplayer rooms.</li>
+          <li>Designed a hybrid data layer: Supabase Postgres with Row-Level Security and JWT auth, plus Cloudflare D1 edge SQLite for hot reads.</li>
+          <li>Built a retrieval-first question engine over a taxonomy-indexed bank, with single-shot LLM generation and JSON-schema output as fallback.</li>
+          <li>Shipped an LLM-as-judge verifier that re-solves each item and validates options, explanations and KaTeX before serving.</li>
+          <li>Drove the roadmap for Solo/Quick/Friends/Host modes, Leagues (timed full-length mocks) and topic-wise analytics.</li>
+        </ul>
+      </div>
+
+      <div class="xp-item reveal">
+        <div class="xp-head"><h3>Founder &amp; Solo Developer</h3><span class="when">2025 – Present</span></div>
+        <p class="xp-co">Penholt <span>· SaaS Academic Workspace for IB Students · <a href="https://penholt.com" target="_blank" rel="noopener">penholt.com</a></span></p>
+        <ul>
+          <li>Shipped penholt.com end to end, from user research to go-to-market.</li>
+          <li>Built the React app; ran discovery → MVP → iterate loops on usage telemetry and user feedback.</li>
+          <li>Set up technical SEO (sitemaps, schema.org structured data) and GA4 funnels for zero-CAC organic growth.</li>
         </ul>
       </div>
 
       <div class="xp-item reveal">
         <div class="xp-head"><h3>Product Management Intern</h3><span class="when">May 2025 – Aug 2025</span></div>
-        <p class="xp-co">RevisionDojo (YC F24) <span>· Global EdTech Platform · Remote</span></p>
+        <p class="xp-co">RevisionDojo (YC F24) <span>· AI-first IB study platform · Remote</span></p>
         <ul>
-          <li>Authored 500+ IB exam-style questions and integrated 1,000+ questions into the platform, achieving 100% syllabus alignment for 300,000+ students across 2,400+ schools.</li>
-          <li>Collaborated with a 10-member cross-functional team to refine AI-driven tools, increasing user engagement by 15%.</li>
-          <li>Provided structured feedback on 20+ features, improving personalized study plans and AI grading accuracy by 10%.</li>
-          <li>Mapped user journeys and syllabus gaps, surfacing friction in study workflows and informing roadmap decisions.</li>
+          <li>Worked on a platform serving 300,000+ students across 2,400+ schools.</li>
+          <li>Audited AI grading against rubric-based marks; failure-mode fixes lifted grading and study-plan quality by 10%.</li>
+          <li>Authored 500+ and integrated 1,000+ exam-style items into the content pipeline at 100% syllabus alignment.</li>
+          <li>Shipped AI tools with a 10-member eng/design team across 20+ feature reviews, lifting engagement by 15%.</li>
         </ul>
       </div>
 
       <div class="xp-item reveal">
         <div class="xp-head"><h3>Associate Consultant Intern</h3><span class="when">Jul 2024</span></div>
-        <p class="xp-co">Distinct Horizon <span>· Agricultural Technology Consultancy · Mumbai, India</span></p>
+        <p class="xp-co">Distinct Horizon <span>· AgriTech Consultancy · Mumbai, India</span></p>
         <ul>
-          <li>Strategized agricultural technology adoption for clients, driving 10–60% productivity gains through ROI analysis of machinery and input costs.</li>
-          <li>Conducted market research and delivered client pitches, strengthening stakeholder relationships.</li>
-          <li>Negotiated partnerships and tracked performance through data-driven metrics, boosting revenue and farmer engagement with technology adoption.</li>
-        </ul>
-      </div>
-
-      <div class="xp-item reveal">
-        <div class="xp-head"><h3>Business Development Intern</h3><span class="when">May 2023 – Jul 2023</span></div>
-        <p class="xp-co">BasketHunt <span>· E-commerce Platform · Remote</span></p>
-        <ul>
-          <li>Owned the outbound funnel end-to-end — sourced and qualified 150+ prospects and built an Excel-based lead-scoring tracker that lifted outreach-to-meeting conversion by ~12%.</li>
-          <li>Benchmarked competitor platforms on pricing, commission structures, and seller onboarding flows; findings shaped pitch positioning and category prioritization.</li>
-          <li>Managed a CRM pipeline of 100+ active conversations, using stage-wise conversion data to tighten follow-up cadence and hand qualified leads to the founding team.</li>
+          <li>Built ROI and unit-economics models on machinery and input costs, identifying 10–60% productivity gains.</li>
+          <li>Benchmarked vendor ecosystems; turned field data into GTM strategy and Excel KPI dashboards for stakeholders.</li>
         </ul>
       </div>
 
@@ -240,81 +245,76 @@
 <section id="projects">
   <div class="container">
     <h2>Projects</h2>
-    <p class="section-sub">Finance, ML, and product strategy work — built in coursework, clubs, and self-directed time.</p>
+    <p class="section-sub">ML systems, LLM training and data-quality work, much of it feeding back into Pley.</p>
     <div class="grid">
 
       <div class="card reveal">
-        <div class="tags"><span class="chip">Quant</span><span class="chip">Finance</span></div>
-        <h3>Quantitative Finance</h3>
-        <p class="when">Summer of Quant, QuantCommunity, IIT Bombay · Jul 2024</p>
+        <div class="tags"><span class="chip">ML Systems</span><span class="chip">Triton</span></div>
+        <h3>Fused Triton Kernel: RMSNorm + RoPE</h3>
+        <p class="when">Self Project · 2026</p>
         <ul>
-          <li>Mastered Time Series Analysis and Financial Derivatives, building deep financial modeling expertise.</li>
-          <li>Optimized investment strategies applying KPI tracking and market-timing insights.</li>
-          <li>Delivered actionable insights on risk assessment and portfolio management.</li>
+          <li>Fused RMSNorm and rotary embedding into one SRAM-resident Triton pass with a custom autograd backward, benchmarked against native PyTorch.</li>
+          <li>Cut HBM round-trips; profiled in Nsight and placed kernels on the roofline, tuning BLOCK_SIZE and num_warps.</li>
         </ul>
       </div>
 
       <div class="card reveal">
-        <div class="tags"><span class="chip">Finance</span><span class="chip">Research</span></div>
-        <h3>FinSearch</h3>
-        <p class="when">Finance Club, IIT Bombay · Jun 2023 – Sep 2023</p>
+        <div class="tags"><span class="chip">Data Quality</span><span class="chip">LLM</span></div>
+        <h3>MinHash Dedup &amp; Synthetic Verifier</h3>
+        <p class="when">Pley R&amp;D · 2026</p>
         <ul>
-          <li>Analyzed capital structure theories through case studies on WACC and tradeoff theory.</li>
-          <li>Evaluated financial models (pecking order, signaling) to optimize lending strategies.</li>
-          <li>Enhanced credit risk management through forecasting and stakeholder analysis.</li>
+          <li>Hashed n-gram shingles into MinHash signatures with LSH banding for sub-linear Jaccard near-duplicate search at corpus scale.</li>
+          <li>Gated synthetic solutions through a verifier model that re-derives answers and rejects inconsistent chain-of-thought traces.</li>
         </ul>
       </div>
 
       <div class="card reveal">
-        <div class="tags"><span class="chip">Machine Learning</span><span class="chip">CNN</span></div>
-        <h3>Skin Cancer Classification</h3>
-        <p class="when">DH302 · Guide: Prof. Kshitij Jadav · Autumn 2023</p>
+        <div class="tags"><span class="chip">LLM Adaptation</span><span class="chip">QLoRA</span></div>
+        <h3>QLoRA Fine-Tune &amp; TIES Merge</h3>
+        <p class="when">Self Project · 2026</p>
         <ul>
-          <li>Built a CNN-based classifier on the ISIC dataset (2,357 images) end-to-end — problem framing through validation.</li>
-          <li>Implemented transfer learning and data augmentation to enhance model performance.</li>
-          <li>Achieved high accuracy distinguishing nine types of skin cancer and benign conditions.</li>
+          <li>Domain-adapted an open 14B LLM for STEM problem-solving on a single 24GB GPU: LoRA on a 4-bit NF4 base with double quantisation and paged AdamW.</li>
+          <li>Merged expert adapters with TIES (trim, elect-sign, disjoint merge) to resolve parameter interference without retraining.</li>
         </ul>
       </div>
 
       <div class="card reveal">
-        <div class="tags"><span class="chip">AI</span><span class="chip">Python</span></div>
-        <h3>Tourism AI Agent</h3>
-        <p class="when">Self Project · Aug 2025</p>
+        <div class="tags"><span class="chip">Alignment</span><span class="chip">KTO</span></div>
+        <h3>KTO Alignment Flywheel</h3>
+        <p class="when">Pley R&amp;D · 2026</p>
         <ul>
-          <li>Developed a Python-based AI agent with fuzzy matching for personalized tourism recommendations.</li>
-          <li>Integrated 2025 travel data, enhancing engagement with attractions and eco-tips.</li>
+          <li>Aligned an SFT model with Kahneman-Tversky Optimisation on binary good/bad learner ratings via TRL, with no paired preference data.</li>
+          <li>Tuned β and the KL reference to curb reward hacking and verbosity drift; tracked win-rate on held-out evals.</li>
+        </ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="tags"><span class="chip">Distributed</span><span class="chip">MoE</span></div>
+        <h3>FSDP Harness + Sparse MoE Router</h3>
+        <p class="when">Self Project · 2026</p>
+        <ul>
+          <li>Custom PyTorch loop sharding a 7B model across 4 GPUs with FSDP (full-shard, bf16) and activation checkpointing.</li>
+          <li>Built top-k MoE gating with a load-balancing auxiliary loss and capacity factor to prevent expert collapse.</li>
+        </ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="tags"><span class="chip">Multimodal</span><span class="chip">Safety</span></div>
+        <h3>VLM Projection Head &amp; Red-Team Fuzzer</h3>
+        <p class="when">Self Project · 2026</p>
+        <ul>
+          <li>Trained an MLP projector mapping frozen SigLIP embeddings into an LLM's token space to reason over photographed STEM questions.</li>
+          <li>Built a tree-of-thought adversarial agent that searches for jailbreaks and edge cases in the safety classifier.</li>
         </ul>
       </div>
 
       <div class="card reveal">
         <div class="tags"><span class="chip">EdTech</span><span class="chip">AI</span></div>
-        <h3>EdTech Math AI Tutor</h3>
+        <h3><a href="https://github.com/shahabrar016/math_ai_tutor" target="_blank" rel="noopener">EdTech Math AI Tutor ↗</a></h3>
         <p class="when">Self Project · Aug 2025</p>
         <ul>
-          <li>Built an AI tutor using SymPy and Matplotlib that solves and visualizes math problems with LaTeX-rendered outputs.</li>
-          <li>Designed interactive features like function plotting, improving learning accessibility by 20%.</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="tags"><span class="chip">Strategy</span><span class="chip">Case Study</span></div>
-        <h3>Social Enterprise Case Study</h3>
-        <p class="when">ENT 613 · Spring 2024–25</p>
-        <ul>
-          <li>Evaluated a social enterprise's business model, identifying growth opportunities via market research.</li>
-          <li>Developed strategies to boost outreach by 15%, integrating financial and operational KPIs.</li>
-          <li>Presented scalability recommendations grounded in stakeholder collaboration.</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="tags"><span class="chip">FEM</span><span class="chip">Research</span></div>
-        <h3>Biomechanics of Thumb CMC Joint</h3>
-        <p class="when">ME 6114 · Guide: Prof. Darshan S. Shah · Spring 2024–25</p>
-        <ul>
-          <li>Analyzed thumb CMC joint mechanics using finite element modeling to simulate load distribution and joint stability.</li>
-          <li>Assessed cartilage stress under varying loads, identifying key stress-concentration areas.</li>
-          <li>Proposed an optimized joint design to enhance stability and reduce wear, validated through simulation.</li>
+          <li>Built an AI tutor with SymPy and Matplotlib that solves and plots math problems with LaTeX-rendered output.</li>
+          <li>Added interactive function plotting to make abstract concepts visual for learners.</li>
         </ul>
       </div>
 
@@ -326,7 +326,7 @@
 <section id="leadership">
   <div class="container">
     <h2>Leadership</h2>
-    <p class="section-sub">Running operations, sponsorships, and people programs at institute scale.</p>
+    <p class="section-sub">Running operations, sponsorships and people programs at institute scale.</p>
     <div class="lead-grid">
 
       <div class="card reveal">
@@ -347,14 +347,6 @@
         </ul>
       </div>
 
-      <div class="card reveal">
-        <h3>Media &amp; PR Coordinator</h3>
-        <p class="when">Abhyuday, IIT Bombay · Jan 2023 – Jun 2023</p>
-        <ul>
-          <li>Designed branding campaigns expanding reach to 400+ universities via digital marketing.</li>
-          <li>Amplified event visibility by 25% through optimized content and KPI-driven outreach.</li>
-        </ul>
-      </div>
 
     </div>
   </div>
@@ -365,9 +357,10 @@
   <div class="container">
     <h2>Skills</h2>
     <p class="section-sub">Grouped by how I use them.</p>
-    <div class="skill-row reveal"><h3>Product</h3><p>Product Roadmapping · User Research · Feature Prioritization · Go-to-Market · KPI Tracking · Funnel Analytics · SEO &amp; Discoverability · Stakeholder Management</p></div>
-    <div class="skill-row reveal"><h3>Engineering</h3><p>Python · SQL · React · SymPy · Matplotlib · Figma · Google Analytics · MATLAB · AutoCAD · Fusion 360 · LaTeX</p></div>
-    <div class="skill-row reveal"><h3>Analysis</h3><p>Financial Modeling · Time Series Analysis · WACC · ROI Analysis · Market Research · Excel Reporting · CRM &amp; Pipeline Management · Process Documentation</p></div>
+    <div class="skill-row reveal"><h3>Languages &amp; Web</h3><p>Python · TypeScript · JavaScript · SQL · React · KaTeX / LaTeX · Git</p></div>
+    <div class="skill-row reveal"><h3>Infra &amp; Data</h3><p>Cloudflare Workers · Cloudflare D1 · Supabase · PostgreSQL · Row-Level Security · JWT Auth · WebSockets</p></div>
+    <div class="skill-row reveal"><h3>AI / ML</h3><p>PyTorch · Triton · Hugging Face Transformers · PEFT · TRL · QLoRA · FSDP · LLM Evals · RAG · MinHash / LSH</p></div>
+    <div class="skill-row reveal"><h3>Product</h3><p>Roadmapping · User Research · Prioritisation · Go-to-Market · KPI Design · Funnel Analytics (GA4) · SEO · Figma · Stakeholder Management</p></div>
   </div>
 </section>
 
@@ -379,7 +372,7 @@
       <h3>Indian Institute of Technology Bombay</h3>
       <p class="meta">B.Tech., Metallurgical Engineering and Materials Science · 2022 – 2026 · CPI 8.26</p>
       <ul>
-        <li>Ranked among the top 0.15 million candidates in JEE Advanced (2022).</li>
+        <li>Qualified JEE Advanced 2022 among 0.15 million candidates.</li>
         <li>Honored by the District Administration for academic excellence at Republic Day Celebrations (2022).</li>
       </ul>
     </div>
@@ -390,7 +383,7 @@
 <section id="contact">
   <div class="container">
     <h2>Let's build something together.</h2>
-    <p>Open to product, operations, and PM conversations — internships, collaborations, or just talking shop about EdTech.</p>
+    <p>Open to product engineering, PM and applied-AI roles, collaborations, or just talking shop about EdTech.</p>
     <div class="btns" style="justify-content:center">
       <a class="btn btn-primary" href="mailto:abrar.iitb@gmail.com">Email me</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/shah-abrar/" target="_blank" rel="noopener">LinkedIn ↗</a>
